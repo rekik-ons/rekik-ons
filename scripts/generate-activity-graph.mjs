@@ -251,7 +251,7 @@ const svg = `
   >Number of Contributions</text>
 
   <text x="${left + chartWidth / 2}" y="${height - 12}" fill="#c5bddb" font-size="13" text-anchor="middle">
-    Last 30 days (ending today)
+    Last 30 days 
   </text>
 </svg>
 `;
