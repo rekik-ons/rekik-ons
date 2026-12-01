@@ -134,8 +134,6 @@ export default onsRekik;
   <img src="./assets/activity-graph.svg" width="100%" alt="Ons Contributions"/>
 </div>
 
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Contributions&fontSize=19&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="Contributions"/>
 
 <div align="center">
