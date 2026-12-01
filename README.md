@@ -116,7 +116,7 @@ export default onsRekik;
 
 <div align="center">
 <img
-  src="https://github-readme-stats.vercel.app/api?username=rekik-ons&show_icons=true&theme=tokyonight&hide_border=true"
+  src="./assets/github-stats.svg"
   height="220"
   alt="GitHub Stats"
 />
