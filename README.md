@@ -2,6 +2,7 @@
 <img src="./assets/moon-banner.svg" width="100%" alt="Ons Rekik banner"/>
 
 
+
 <!-- Self-hosted typing animation (file: assets/typing.svg) -->
 <div align="center">
   <img src="./assets/typing.svg" width="640" height="188" alt="Full-Stack · Mobile · AI Developer | Computer Vision & Data Science | Open to PFE internships & freelance | Curiosity is my driving force"/>
