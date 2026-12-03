@@ -63,7 +63,6 @@ export default onsRekik;
 <img src="https://img.shields.io/badge/REST_API-0d1117?style=flat-square&logo=fastapi&logoColor=009688" alt="REST API"/>
 
 <br/>
-
 <img src="https://img.shields.io/badge/AI_&_COMPUTER_VISION-0d1117?style=for-the-badge&labelColor=0d1117&color=F472B6" alt="AI"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&perline=3&theme=dark" alt="AI"/>
@@ -79,7 +78,6 @@ export default onsRekik;
 <img src="https://img.shields.io/badge/Anomaly_Detection-0d1117?style=flat-square" alt="Anomaly Detection"/>
 
 <br/><br/>
-
 <img src="https://img.shields.io/badge/DATA_&_BI-0d1117?style=for-the-badge&labelColor=0d1117&color=34D399" alt="data and BI"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=pandas,numpy,powerbi,mysql,sqlite&perline=5&theme=dark" alt="data and BI"/>
