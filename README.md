@@ -17,6 +17,7 @@
   <a href="mailto:onsrekik9@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
   <a href="https://ons-rekik-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </div>
+
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=About%20me&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="About me"/>
 
