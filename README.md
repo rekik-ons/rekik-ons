@@ -119,7 +119,6 @@ export default onsRekik;
   <img src="https://streak-stats.demolab.com/?user=rekik-ons&theme=tokyonight&background=0d1117&hide_border=true&v=2" alt="streak" />
 </div>
 
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Activity&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="Activity"/>
 
 <div align="center">
