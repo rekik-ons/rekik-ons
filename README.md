@@ -12,7 +12,6 @@
 </div>
 
 <br/>
-
 <div align="center">
   <a href="https://www.linkedin.com/in/rekik-ons"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
   <a href="mailto:onsrekik9@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email"/></a>
