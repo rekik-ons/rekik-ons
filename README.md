@@ -116,7 +116,7 @@ export default onsRekik;
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=rekik-ons&theme=tokyonight&background=0d1117&hide_border=true" alt="streak" />
+  <img src="https://streak-stats.demolab.com/?user=rekik-ons&theme=tokyonight&background=0d1117&hide_border=true&v=2" alt="streak" />
 </div>
 
 
