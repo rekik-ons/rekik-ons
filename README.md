@@ -61,7 +61,6 @@ export default onsRekik;
 <img src="https://img.shields.io/badge/Java_EE-0d1117?style=flat-square&logo=openjdk&logoColor=white" alt="Java EE"/>
 <img src="https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
 <img src="https://img.shields.io/badge/REST_API-0d1117?style=flat-square&logo=fastapi&logoColor=009688" alt="REST API"/>
-
 <br/>
 <img src="https://img.shields.io/badge/AI_&_COMPUTER_VISION-0d1117?style=for-the-badge&labelColor=0d1117&color=F472B6" alt="AI"/>
 <br/><br/>
