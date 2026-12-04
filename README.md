@@ -50,7 +50,8 @@ export default onsRekik;
 <div align="center">
 
 <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGES-0d1117?style=for-the-badge&labelColor=0d1117&color=36BCF7" alt="languages"/>
-<br/><br/>
+<br/>
+<br/>
 <img src="https://skillicons.dev/icons?i=py,java,js,html,css&perline=5&theme=dark" alt="programming languages"/>
 <br/>
 <img src="https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
