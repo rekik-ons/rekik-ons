@@ -6,6 +6,7 @@
   <img src="./assets/typing.svg" width="640" height="188" alt="Full-Stack · Mobile · AI Developer | Computer Vision & Data Science | Open to PFE internships & freelance | Curiosity is my driving force"/>
 </div>
 
+
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=rekik-ons&label=Visits&color=0e75b6&labelColor=0d1117&style=for-the-badge" alt="visits"/>
   <img src="https://img.shields.io/badge/Open_to-PFE_Internship-2ea44f?style=for-the-badge&labelColor=0d1117" alt="availability"/>
