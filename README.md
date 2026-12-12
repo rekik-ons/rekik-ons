@@ -61,6 +61,7 @@ export default onsRekik;
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=react,angular,fastapi,bootstrap,flutter&perline=5&theme=dark" alt="web and mobile"/>
 <br/>
+
 <img src="https://img.shields.io/badge/Java_EE-0d1117?style=flat-square&logo=openjdk&logoColor=white" alt="Java EE"/>
 <img src="https://img.shields.io/badge/React_Native-0d1117?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
 <img src="https://img.shields.io/badge/REST_API-0d1117?style=flat-square&logo=fastapi&logoColor=009688" alt="REST API"/>
