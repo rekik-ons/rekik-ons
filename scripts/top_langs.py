@@ -32,6 +32,14 @@ for r in repos:
     for lang, size in get(r["languages_url"]).items():
         totals[lang] = totals.get(lang, 0) + size
 
+# Notebooks contain Python code: merge them into Python
+if "Jupyter Notebook" in totals:
+    totals["Python"] = totals.get("Python", 0) + totals.pop("Jupyter Notebook")
+
+# Hide languages under 1% (they would show as 0.0%)
+grand_total = sum(totals.values()) or 1
+totals = {l: v for l, v in totals.items() if v / grand_total >= 0.01}
+
 top = sorted(totals.items(), key=lambda x: -x[1])[:MAX_LANGS]
 total = sum(v for _, v in top) or 1
 
