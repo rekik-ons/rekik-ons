@@ -109,7 +109,7 @@ export default onsRekik;
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=GitHub%20Statistics&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=GitHub%20Statistics&fontSize=20&fontColor=36BCF7&fontAlign=10&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
 
 <div align="center">
 <img
@@ -130,7 +130,7 @@ export default onsRekik;
   <img src="./assets/activity-graph.svg" width="100%" alt="Ons Contributions"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Contributions&fontSize=19&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="Contributions"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Contributions&fontSize=20&fontColor=36BCF7&fontAlign=8&fontAlignY=52" width="100%" alt="Contributions"/>
 
 <div align="center">
   <img alt="snake" src="https://raw.githubusercontent.com/rekik-ons/rekik-ons/output/github-snake.svg" />
