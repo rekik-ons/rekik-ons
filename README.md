@@ -20,7 +20,7 @@
 </div>
 
 <br/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=About%20me&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="About me"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=About%20me&fontSize=20&fontColor=36BCF7&fontAlign=5&fontAlignY=52" width="100%" alt="About me"/>
 
 ```ts
 const onsRekik = {
@@ -43,7 +43,7 @@ export default onsRekik;
 - 🌱 Deepening my knowledge of **Machine Learning, Deep Learning and LLMs**
 - 🎯 Looking for: **PFE internship · Freelance · Project contributions**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Skills&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="Skills"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Skills&fontSize=20&fontColor=36BCF7&fontAlign=3.5&fontAlignY=52" width="100%" alt="Skills"/>
 
 <div align="center">
 
@@ -109,7 +109,7 @@ export default onsRekik;
 
 
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=GitHub%20Statistics&fontSize=20&fontColor=36BCF7&fontAlign=10&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=GitHub%20Statistics&fontSize=20&fontColor=36BCF7&fontAlign=9.5&fontAlignY=52" width="100%" alt="GitHub Statistics"/>
 
 <div align="center">
 <img
@@ -124,13 +124,13 @@ export default onsRekik;
   <img src="https://streak-stats.demolab.com/?user=rekik-ons&theme=tokyonight&background=0d1117&hide_border=true&v=2" alt="streak" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Activity&fontSize=20&fontColor=36BCF7&fontAlign=6&fontAlignY=52" width="100%" alt="Activity"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Activity&fontSize=20&fontColor=36BCF7&fontAlign=4.5&fontAlignY=52" width="100%" alt="Activity"/>
 
 <div align="center">
   <img src="./assets/activity-graph.svg" width="100%" alt="Ons Contributions"/>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Contributions&fontSize=20&fontColor=36BCF7&fontAlign=8&fontAlignY=52" width="100%" alt="Contributions"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1e1b4b&height=44&section=header&text=Contributions&fontSize=20&fontColor=36BCF7&fontAlign=7&fontAlignY=52" width="100%" alt="Contributions"/>
 
 <div align="center">
   <img alt="snake" src="https://raw.githubusercontent.com/rekik-ons/rekik-ons/output/github-snake.svg" />
