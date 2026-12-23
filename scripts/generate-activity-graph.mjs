@@ -97,10 +97,15 @@ const chartWidth = width - left - right;
 const chartHeight = height - top - bottom;
 const baseline = top + chartHeight;
 
-// Y-axis scale: always starts at zero
-const maxContributions = Math.max(5, ...dailyData.map(d => d.count));
-const step = Math.max(1, Math.ceil(maxContributions / 5));
-const yMax = step * 5;
+// Dynamic Y-axis scale
+const maxContributions = Math.max(0, ...dailyData.map(d => d.count));
+
+const yMax = Math.max(
+  5,
+  Math.ceil((maxContributions + 5) / 5) * 5
+);
+
+const step = yMax / 5;
 
 // X axis: 30 days, the last one on the right is always today
 const xFor = dayIndex => left + (dayIndex / (windowDays - 1)) * chartWidth;
@@ -133,9 +138,11 @@ for (let i = 0; i <= 20; i++) {
   );
 }
 
-// Y-axis labels
-for (let value = 0; value <= yMax; value += step) {
+// Y-axis labels: 6 evenly spaced levels
+for (let i = 0; i <= 5; i++) {
+  const value = i * step;
   const y = baseline - (value / yMax) * chartHeight;
+
   yLabels.push(
     `<text x="${left - 15}" y="${y + 4}" fill="#c5bddb" font-size="13" text-anchor="end">${value}</text>`
   );
