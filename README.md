@@ -130,6 +130,7 @@ export default onsRekik;
   <img src="./assets/activity-graph.svg" width="100%" alt="Ons Contributions"/>
 </div>
 
+
 <img src="./assets/title-contributions.svg" width="100%" alt="Contributions"/>
 
 <div align="center">
